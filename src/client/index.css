@@ -1,0 +1,28 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-paper: #f7f0dc;
+  --color-parchment: #efe3c2;
+  --color-card: #fffaf0;
+  --color-ink: #29241a;
+  --color-inksoft: #5c5545;
+  --color-blood: #b3392e;
+  --color-blooddeep: #8c2b21;
+  --color-brass: #a97b1f;
+  --color-night: #16130e;
+  --color-nightcard: #221e16;
+  --color-nightline: #3d372a;
+  --color-bone: #ece3cb;
+  --color-bonesoft: #b8ad92;
+}
+
+.stamp {
+  display: inline-block;
+  transform: rotate(-6deg);
+  border: 2px solid currentColor;
+  border-radius: 4px;
+  padding: 0 6px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
